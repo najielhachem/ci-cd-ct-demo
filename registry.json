@@ -19,10 +19,14 @@
     "5": {
       "threshold": 1.5059,
       "trained_on": "datasets/train.csv"
+    },
+    "6": {
+      "threshold": 1.5059,
+      "trained_on": "datasets/train.csv"
     }
   },
   "aliases": {
-    "challenger": "5",
+    "challenger": "6",
     "champion": "1"
   }
 }
